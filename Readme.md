@@ -1,4 +1,4 @@
-==> Projectile Motion Simulator
+# Projectile Motion Simulator
 
 ## Overview
 
